@@ -1,0 +1,16 @@
+@import "tailwindcss" theme(static);
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: Inter, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, system-ui, sans-serif;
+}
+
+.modal-container {
+  --default-scrollbar-width: 0px;
+
+  @apply w-full;
+  @apply translate-x-[calc(-50%-1/2*var(--scrollbar-width,var(--default-scrollbar-width)))];
+  @apply max-w-[min(calc(var(--ui-container)-(--spacing(8))),calc(100%-(--spacing(8))))];
+  @apply sm:max-w-[min(calc(var(--ui-container)-(--spacing(12))),calc(100%-(--spacing(12))))];
+  @apply lg:max-w-[min(calc(var(--ui-container)-(--spacing(16))),calc(100%-(--spacing(16))))];
+}
